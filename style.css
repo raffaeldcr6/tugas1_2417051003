@@ -1,0 +1,107 @@
+body{
+    font-family:"Times New Roman", Times, serif;
+    color:#f5db48;
+
+    background: linear-gradient(135deg,
+    #2a1e5c,
+    #6c2b7a,
+    #c13b3b);
+
+    margin:0;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    padding-top:60px;
+}
+
+.card{
+    background:#1f1a2e;
+    width:360px;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.Zenith{
+    position:absolute;
+    top:-50px;
+    left:50%;
+    transform:translateX(-50%);
+    width:180px;
+    margin-bottom:10px;
+}
+
+.foto{
+    width:120px;
+    border-radius:40%;
+    margin-bottom:15px;
+}
+
+.button-group{
+    margin-top:15px;
+
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:12px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 15px;
+    margin:6px;
+
+    background:#3498db;
+    color:white;
+
+    text-decoration:none;
+    border-radius:8px;
+
+    transition:0.3s;
+}
+
+.btn i{
+    margin-right:6px;
+}
+
+.btn:hover{
+    background:#2ecc71;
+}
+
+.btn:nth-child(1){
+    background:#0077b5; 
+}
+
+.btn:nth-child(2){
+    background:#ff0000; 
+}
+
+.btn:nth-child(3){
+    background:#333; 
+}
+
+.btn:nth-child(4){
+    background:#e1306c;
+}
+
+.btn:hover{
+    opacity:0.8;
+}
+
+.video{
+    margin-top:20px;
+}
+
+.video img{
+    width:100%;
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.video img:hover{
+    transform:scale(1.05);
+}
